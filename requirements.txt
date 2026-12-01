@@ -5,3 +5,4 @@ jupyter
 ipykernel
 scikit-learn
 seaborn
+pyarrow
